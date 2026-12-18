@@ -5,13 +5,21 @@
 <p align="center"><strong>如果能再回到人生中的一个瞬间，你想站在哪里？</strong></p>
 
 <p align="center">
-  <a href="https://github.com/aliensco/earth_online/issues/new?template=place.yml"><strong>发起我的复现</strong></a>　 · 　
-  <a href="https://github.com/aliensco/earth_online/issues">寻找同伴</a>　 · 　
-  <a href="CONTRIBUTING.md">拿走建模提示词</a>　 · 　
-  <a href="https://wcqqq1214.github.io/gxu-campus-3d/">在线逛校园 ↗</a>
+  <a href="CONTRIBUTING.md"><strong>复制 Agent 提示词</strong></a>　 · 　
+  <a href="https://wcqqq1214.github.io/gxu-campus-3d/">体验 3D 校园 ↗</a>　 · 　
+  <a href="https://github.com/aliensco/earth_online/issues">寻找同伴</a>
 </p>
 
-Earth Online 邀请你用 **GPT-6.3 Astra** 或熟悉的工具，把真实世界里值得记住的地方、物件和瞬间做成 3D 作品。有人搭起一座城，有人只做了外婆家门口的竹椅。两件作品都属于这颗地球。
+把下面这段发给 **GPT-6.3 Astra** 或其他能读取链接的 AI。换成你自己的回忆就能开始。
+
+```text
+请读取并按这份 Earth Online Agent 提示词开始制作：
+https://raw.githubusercontent.com/aliensco/earth_online/main/CONTRIBUTING.md
+
+我想复现小时候放学等车的路口。小卖部有橘色遮阳棚，门口停着一辆红色自行车。
+```
+
+AI 打不开链接？[复制完整提示词](CONTRIBUTING.md)发给它，再说说你记得的细节。照片和草图都可以，只有一句话也可以。
 
 ## 你想从哪里开始？
 
@@ -22,16 +30,6 @@ Earth Online 邀请你用 **GPT-6.3 Astra** 或熟悉的工具，把真实世界
 | 🚲 **复现一件旧物** | 小时候那辆自行车，车铃掉了漆，后座绑着一根红绳。 |
 | 🎓 **复现你的校园** | 从宿舍走到操场，沿途经过几棵会开花的树？ |
 | 🌏 **复现城市与自然** | 一座立交桥、一段海岸线，或你登顶时看到的整片山谷。 |
-
-### 第一次参与，试着写下三句话
-
-> 我想回到 2008 年夏天，放学后等车的那个路口。  
-> 我记得小卖部有橘色的遮阳棚，冰柜上压着一块玻璃。  
-> 我想先做出这个店面，再找人一起补上公交站。
-
-**[把你的三句话写进 Issue →](https://github.com/aliensco/earth_online/issues/new?template=place.yml)**　只凭记忆也可以。写上大致年代，把确定的细节和猜测分开。私人场景可用化名，省略地址和坐标。
-
-有照片或草图？用[建模提示词](CONTRIBUTING.md)搭出第一版，发张截图请熟悉它的人帮忙。也欢迎[推荐已有的开源作品](https://github.com/aliensco/earth_online/issues/new?template=place.yml)。
 
 ## 走进已经建好的世界
 

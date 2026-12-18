@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 ![Open World Plan · 开放世界计划，夕阳下的老街、小卖部和放学骑车回家的孩子](assets/open-world-plan.jpg)
 
 <h1 align="center">复现你记忆里的世界</h1>

@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="CONTRIBUTING.en.md">English</a></p>
+
 # Open World Plan · 3D 制作与公开投稿 Agent
 
 复制下方指令即请求 Agent 公开投稿。需要能操作 GitHub 的 Agent 和你的 GitHub 账号。
@@ -24,10 +26,11 @@ https://github.com/aliensco/open-world-plan
 作品放在 works/<用户名>/<短名>/，不要覆盖别人的文件。
 包含入口、源码、必要资源、可用的预览图和作品 README.md。
 写明作者、打开方式、已测试功能、估算项、素材来源和已知许可。
-在仓库首页“社区作品”下追加一行作品名、作者和作品目录的相对链接。
+在 README.md 的“社区作品”和 README.en.md 的“Community creations”下
+分别追加一行作品名、作者和作品目录的相对链接。
 
 三、公开上传
-只提交作品目录和首页新增条目。检查文件清单、差异及二进制资源。
+只提交作品目录和两个首页的新增条目。检查文件清单、差异及二进制资源。
 排除密钥、私人地址、定位元数据、原始参考照片和无权公开的素材。
 用原创替代不明来源的资源。不要上传聊天记录或无关文件。
 有上游写权限时，直接推送到 aliensco/open-world-plan 的新分支。

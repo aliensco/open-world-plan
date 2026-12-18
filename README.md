@@ -1,4 +1,4 @@
-![Earth Online · 地球复现计划，夕阳下的老街、小卖部和放学骑车回家的孩子](assets/earth-online.jpg)
+![Open World Plan · 开放世界计划，夕阳下的老街、小卖部和放学骑车回家的孩子](assets/open-world-plan.jpg)
 
 <h1 align="center">复现你记忆里的世界</h1>
 
@@ -13,7 +13,7 @@
 把下面这段发给 **GPT-6.3 Astra** 或其他能读取链接的 AI。换成你自己的回忆就能开始。
 
 ```text
-请读取并按这份 Earth Online Agent 提示词开始制作：
+请读取并按这份 Open World Plan Agent 提示词开始制作：
 https://raw.githubusercontent.com/aliensco/earth_online/main/CONTRIBUTING.md
 
 我想复现小时候放学等车的路口。小卖部有橘色遮阳棚，门口停着一辆红色自行车。

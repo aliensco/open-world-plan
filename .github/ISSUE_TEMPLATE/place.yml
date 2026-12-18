@@ -1,31 +1,32 @@
-name: 认领地点或推荐作品
-description: 从一个地标开始，也可以提交已有项目或纠错
-title: "[地点] 城市 · 地点"
+name: 发起复现或推荐作品
+description: 分享一个地点、一件物品，或一个想再回去的瞬间
+title: "[复现] "
 body:
   - type: dropdown
     id: kind
     attributes:
       label: 我想做什么
       options:
-        - 认领建模
+        - 自己建模
+        - 分享记忆，寻找建模伙伴
         - 推荐已有项目
         - 补充资料或纠错
     validations:
       required: true
   - type: textarea
-    id: place
+    id: subject
     attributes:
-      label: 地点与范围
-      placeholder: 城市、学校、校门到哪条路，打算复现哪一年？
+      label: 你想复现什么？
+      description: 这里公开可见，请隐去私人住址、身份和照片定位信息。
+      placeholder: 我想回到 2008 年夏天，放学后等车的路口。我记得橘色的遮阳棚，想先搭出小卖部。
     validations:
       required: true
   - type: textarea
     id: sources
     attributes:
-      label: 参考资料或仓库链接
-      description: 请注明作者和已知的许可。尚未确认可写待核实。
+      label: 参考资料或仓库链接（可选）
+      description: 可以只凭记忆。引用资料时请注明作者和已知许可，区分确定和推测的细节。
   - type: textarea
     id: help
     attributes:
-      label: 进度和需要的帮助
-      placeholder: 我能搭白模，希望有人帮忙核对屋顶形状。
+      label: 已有进度和想找的帮手（可选）

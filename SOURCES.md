@@ -1,4 +1,6 @@
-# 作品来源
+# 作品来源 · Credits and licenses
+
+[简体中文](README.md) · [English](README.en.md)
 
 ## 南宁 · 广西大学主校区
 
@@ -13,7 +15,20 @@
 
 收录不代表原作者参与本计划。各作品的授权范围相互独立。
 
-## 广西大学项目原始许可
+## Guangxi University · Nanning
+
+[wcqqq1214](https://github.com/wcqqq1214/gxu-campus-3d) created the campus model. The unmodified submodule and the aerial preview both use [revision d894368d19](https://github.com/wcqqq1214/gxu-campus-3d/tree/d894368d195a85d31393d6513e12bf25de79486f).
+
+The MIT notice below covers the original code, documentation, models, materials and renders. Geographic database © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), licensed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Check the [third-party notices](https://github.com/wcqqq1214/gxu-campus-3d/blob/d894368d195a85d31393d6513e12bf25de79486f/licenses/THIRD_PARTY.md) for individual assets. When updating, review model, texture and data licenses, check the preview and record the new commit.
+
+## External projects
+
+- [Chongqing University by ZhipengGui](https://github.com/zhipengGui/cqu-campus-3d) reserves all rights to its original code and models. Contact the author before reuse.
+- [Manhattan by rolyatmax](https://github.com/rolyatmax/nyc-buildings) is a reference link only. No code or data from it is included.
+
+Each project has its own terms. A listing does not imply participation by its creator.
+
+## 广西大学项目原始许可 · Original MIT notice
 
 ```text
 MIT License

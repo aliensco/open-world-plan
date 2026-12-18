@@ -5,21 +5,28 @@
 <p align="center"><strong>如果能再回到人生中的一个瞬间，你想站在哪里？</strong></p>
 
 <p align="center">
-  <a href="CONTRIBUTING.md"><strong>复制 Agent 提示词</strong></a>　 · 　
+  <a href="CONTRIBUTING.md"><strong>复制制作与投稿提示词</strong></a>　 · 　
   <a href="https://wcqqq1214.github.io/gxu-campus-3d/">体验 3D 校园 ↗</a>　 · 　
   <a href="https://github.com/aliensco/open-world-plan/issues">寻找同伴</a>
 </p>
 
-把下面这段发给 **GPT-6.3 Astra** 或其他能读取链接的 AI。换成你自己的回忆就能开始。
+## 让 AI 制作并投稿
+
+把下面这段发给能操作 GitHub 的 Agent，把最后一段换成你的回忆。
 
 ```text
-请读取并按这份 Open World Plan Agent 提示词开始制作：
+请读取这份制作与投稿指令并执行：
 https://raw.githubusercontent.com/aliensco/open-world-plan/main/CONTRIBUTING.md
+
+请用我的 GitHub 账号公开上传完成的 3D 作品，
+向 aliensco/open-world-plan 的 main 提交 Pull Request，发回 PR 链接。
 
 我想复现小时候放学等车的路口。小卖部有橘色遮阳棚，门口停着一辆红色自行车。
 ```
 
-AI 打不开链接？[复制完整提示词](CONTRIBUTING.md)发给它，再说说你记得的细节。照片和草图都可以，只有一句话也可以。
+**投稿会公开作品和 GitHub 署名。** 普通参与者由 Agent 自动 Fork 并提交 PR，维护者合并后作品会出现在首页。请勿附上私人信息。
+
+AI 打不开链接时，[复制完整投稿提示词](CONTRIBUTING.md)发给它。
 
 ## 你想从哪里开始？
 
@@ -44,6 +51,10 @@ AI 打不开链接？[复制完整提示词](CONTRIBUTING.md)发给它，再说�
 **再去看看**　[重庆大学 · 虎溪](https://zhipenggui.github.io/cqu-campus-3d/)　/　[重庆大学 · 沙坪坝 A 区](https://zhipenggui.github.io/cqu-campus-3d/?campus=shapingba)　/　[纽约 · 曼哈顿建筑群](https://github.com/rolyatmax/nyc-buildings)
 
 以上三个入口通往外部作品。横幅为 AI 创作的概念场景。
+
+## 社区作品
+
+[查看正在审核的投稿](https://github.com/aliensco/open-world-plan/pulls)
 
 ## 一起把地球拼起来
 

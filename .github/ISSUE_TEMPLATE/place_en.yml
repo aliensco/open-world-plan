@@ -1,0 +1,32 @@
+name: Recreate a memory or suggest a project
+description: Share a place, an object or a moment you would love to revisit.
+title: "[Recreation] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: How would you like to contribute?
+      options:
+        - Build a model
+        - Share a memory and find collaborators
+        - Recommend an existing project
+        - Add references or suggest corrections
+    validations:
+      required: true
+  - type: textarea
+    id: subject
+    attributes:
+      label: What would you like to recreate?
+      description: This is public. Omit private addresses, identifying details and photo location metadata.
+      placeholder: In the summer of 2008 I waited for the bus outside a shop with an orange awning. I want to start with the storefront.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: References or repository links (optional)
+      description: A memory is enough. Credit any sources and known licenses, and distinguish facts from guesses.
+  - type: textarea
+    id: help
+    attributes:
+      label: Progress and help wanted (optional)

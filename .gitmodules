@@ -1,0 +1,3 @@
+[submodule "external/gxu-campus-3d"]
+	path = external/gxu-campus-3d
+	url = https://github.com/wcqqq1214/gxu-campus-3d.git

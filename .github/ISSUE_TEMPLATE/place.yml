@@ -1,0 +1,31 @@
+name: 认领地点或推荐作品
+description: 从一个地标开始，也可以提交已有项目或纠错
+title: "[地点] 城市 · 地点"
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 我想做什么
+      options:
+        - 认领建模
+        - 推荐已有项目
+        - 补充资料或纠错
+    validations:
+      required: true
+  - type: textarea
+    id: place
+    attributes:
+      label: 地点与范围
+      placeholder: 城市、学校、校门到哪条路，打算复现哪一年？
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 参考资料或仓库链接
+      description: 请注明作者和已知的许可。尚未确认可写待核实。
+  - type: textarea
+    id: help
+    attributes:
+      label: 进度和需要的帮助
+      placeholder: 我能搭白模，希望有人帮忙核对屋顶形状。

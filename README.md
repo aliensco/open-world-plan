@@ -7,14 +7,14 @@
 <p align="center">
   <a href="CONTRIBUTING.md"><strong>复制 Agent 提示词</strong></a>　 · 　
   <a href="https://wcqqq1214.github.io/gxu-campus-3d/">体验 3D 校园 ↗</a>　 · 　
-  <a href="https://github.com/aliensco/earth_online/issues">寻找同伴</a>
+  <a href="https://github.com/aliensco/open-world-plan/issues">寻找同伴</a>
 </p>
 
 把下面这段发给 **GPT-6.3 Astra** 或其他能读取链接的 AI。换成你自己的回忆就能开始。
 
 ```text
 请读取并按这份 Open World Plan Agent 提示词开始制作：
-https://raw.githubusercontent.com/aliensco/earth_online/main/CONTRIBUTING.md
+https://raw.githubusercontent.com/aliensco/open-world-plan/main/CONTRIBUTING.md
 
 我想复现小时候放学等车的路口。小卖部有橘色遮阳棚，门口停着一辆红色自行车。
 ```
@@ -58,8 +58,8 @@ AI 打不开链接？[复制完整提示词](CONTRIBUTING.md)发给它，再说�
 普通克隆只取目录和文档。按需下载广西大学项目：
 
 ```sh
-git clone https://github.com/aliensco/earth_online.git
-cd earth_online
+git clone https://github.com/aliensco/open-world-plan.git
+cd open-world-plan
 git submodule update --init external/gxu-campus-3d
 ```
 
